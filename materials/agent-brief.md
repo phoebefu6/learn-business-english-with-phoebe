@@ -79,7 +79,7 @@ from Bash and quote only what it prints. Otherwise do not quote counts.
   Known disagreement: the Plain English Campaign email guide says too formal rarely offends;
   its plain English guide and the US guidelines argue against formal sentences. Frame vs sentences.
 - Citations in the exact form of the map's appendix; anything marked Tier R is "reported".
-- NEVER "draw" or "draws".
+- Describe chance in plain words.
 - Default to the English word. Do not use Chinese, Malay or other non-English terms on the page.
   If one is genuinely unavoidable it carries its English in brackets right after it, every time.
 - Running case: **Mei Lin Goh, a constructed data analyst at Harbourline, a constructed logistics
